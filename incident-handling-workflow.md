@@ -36,10 +36,10 @@ This helps determine whether escalation is required.
 
 I document all incidents clearly and accurately, ensuring:
 
-* Key details are recorded
-* Information is structured and easy to understand
-* Updates are logged as the situation develops
-* The manager is updated via email depending on the severity of the incident
+* All key details are recorded  
+* All information is structured and easy to understand  
+* All updates are logged as the situation develops  
+* The manager is updated via email based on the severity and potential impact of the incident  
 
 ### 4. Escalation
 
