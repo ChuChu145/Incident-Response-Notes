@@ -1,44 +1,25 @@
-# 📘 Incident Response Notes
+# Operational Incident Handling Experience
 
-This repository documents my real-world experience handling incidents in an operational environment, translated into skills relevant for a Security Operations Centre (SOC) role.
+Professional incident-handling experience, documented in a way that highlights skills transferable to a Security Operations Centre (SOC).
 
----
+## Read the workflow
 
-## 🧠 Purpose
+**[Incident Handling Workflow](./incident-handling-workflow.md)**
 
-To demonstrate practical experience in:
+This report describes how I monitor incoming operational incidents, assess urgency, document events accurately, escalate issues to the appropriate team and maintain communication during response.
 
-* Monitoring and handling incidents
-* Documenting and tracking events
-* Assessing and escalating issues
-* Communicating during active situations
+| Operational responsibility | SOC-relevant transferable skill |
+| --- | --- |
+| Monitoring and reviewing events | Alert monitoring and initial assessment |
+| Prioritising issues | Severity assessment and triage |
+| Documenting updates and decisions | Case documentation and evidence tracking |
+| Escalating and coordinating response | Incident escalation and stakeholder communication |
+| Monitoring until resolution | Case follow-up and handover |
 
----
+## Scope
 
-## 📂 Contents
+This is anonymised documentation of professional operational incident handling, not a claim of professional cybersecurity incident response or a report containing confidential client data.
 
-### 🔹 Incident Handling Experience
+For technical security investigations, see my [SOC Analyst Labs](https://github.com/ChuChu145/soc-analyst-labs). For automated reporting, see my [AI SOC Triage Agent](https://github.com/ChuChu145/ai-soc-triage-agent).
 
-* [Incident Handling Experience](./incident-handling-workflow.md)
-
----
-
-## 🛠️ Skills Demonstrated
-
-* Incident triage and prioritisation
-* Structured documentation
-* Real-time monitoring
-* Escalation and coordination
-* Attention to detail
-
----
-
-## 🔐 Note on Data
-
-All information in this repository is anonymised and does not include any sensitive or proprietary data.
-
----
-
-## 🎯 Goal
-
-To bridge my current operational experience with cybersecurity practices and build a foundation for a SOC Analyst role.
+[Back to my GitHub profile](https://github.com/ChuChu145)
